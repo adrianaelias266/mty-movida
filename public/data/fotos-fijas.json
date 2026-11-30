@@ -210,14 +210,12 @@
  "ar01": null,
  "ar02": null,
  "dt01": null,
- "fl01": null,
  "ur01": null,
  "ur02": null,
  "ur03": null,
  "ur04": null,
  "ur05": null,
  "ur06": null,
- "ch01": null,
  "ah01": null,
  "ct12": null,
  "pl01": null,
@@ -288,7 +286,6 @@
   }
  },
  "hm27": null,
- "sp25": null,
  "pe02": {
   "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Auditorio_San_Pedro_Tlalcuapan.JPG/960px-Auditorio_San_Pedro_Tlalcuapan.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
   "credito": {
