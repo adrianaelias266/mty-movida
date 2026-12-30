@@ -1,5 +1,5 @@
 {
- "_revisado": "2026-12-29",
+ "_revisado": "2026-12-30",
  "palnorte": {
   "firma": "f2de0290f881",
   "menciona": "2027",
@@ -18,9 +18,9 @@
   "cambio": "2026-11-26"
  },
  "ficmty": {
-  "firma": "81fc3391a564",
+  "firma": "ae40088b8e2a",
   "menciona": null,
-  "cambio": "2026-12-29"
+  "cambio": "2026-12-30"
  },
  "xantoluz": {},
  "calabazas": {
@@ -64,16 +64,16 @@
  "teatronl": {},
  "cinelatino": {},
  "artsweek": {
-  "firma": "81fc3391a564",
-  "menciona": null,
-  "cambio": "2026-12-29"
+  "firma": "5203736b5aab",
+  "menciona": "2027",
+  "cambio": "2026-12-30"
  },
  "itinerarte": {},
  "expoguadalupe": {},
  "megatrompo": {
-  "firma": "81fc3391a564",
+  "firma": "b575f1f73045",
   "menciona": null,
-  "cambio": "2026-12-29"
+  "cambio": "2026-12-30"
  },
  "lovethe90s": {},
  "_descubiertos": []
