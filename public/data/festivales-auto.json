@@ -1,9 +1,9 @@
 {
- "_revisado": "2026-12-31",
+ "_revisado": "2027-01-01",
  "palnorte": {
-  "firma": "f2de0290f881",
-  "menciona": "2027",
-  "cambio": "2026-12-08"
+  "firma": "6fa3c6a3020e",
+  "menciona": null,
+  "cambio": "2027-01-01"
  },
  "machaca": {},
  "liveout": {},
@@ -65,7 +65,7 @@
  "cinelatino": {},
  "artsweek": {
   "firma": "5203736b5aab",
-  "menciona": "2027",
+  "menciona": null,
   "cambio": "2026-12-30"
  },
  "itinerarte": {},
